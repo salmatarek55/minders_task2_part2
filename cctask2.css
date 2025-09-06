@@ -1,0 +1,45 @@
+body{
+    background-color:rgb(224, 209, 209);
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.boxes{
+    display: flex;
+    align-items: center;
+  width: 800px;
+  border-radius: 2px;
+  padding:10px;
+    background-color: rgb(143, 137, 137);
+    color: white;
+    height: auto;
+    text-align: center;
+}
+.box1{
+    background-color: rgb(195, 129, 8);
+}
+.box2{
+    background-color: rgb(17, 124, 89);
+}
+.box3{
+    background-color: rgb(3, 58, 38);
+}
+.button{
+    background-color:white;
+    padding: 12px;
+    width: 50%;
+    border-radius: 30px;
+    font-size: 16px;
+    justify-content: center;
+    text-align: center;
+    margin: 15px;
+}
+.box1 .button{
+    color: rgb(195, 129, 8);
+}
+.box2 .button{
+    color: rgb(17, 124, 89);
+}
+.box3 .button{
+    color: rgb(3, 58, 38);
+}
